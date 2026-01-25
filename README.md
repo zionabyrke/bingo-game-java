@@ -2,7 +2,7 @@
 A simple CLI bingo game
 
 ## Demo
-![BingoGame Demo](demp.gif.gif)
+<img src="demo.gif.gif" alt="BingoGame Demo" width="1200px">
 
 ## Run game
 ```bash
