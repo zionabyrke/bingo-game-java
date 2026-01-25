@@ -2,7 +2,7 @@
 A simple CLI bingo game
 
 ## Demo
-![BingoGame Demo](demp.gif)
+![BingoGame Demo](demp.gif.gif)
 
 ## Run game
 ```bash
